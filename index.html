@@ -222,6 +222,7 @@ const intro=document.getElementById("intro");let done=false;
 function light(){if(done)return;done=true;intro.classList.add("lit");
 setTimeout(()=>{document.body.classList.remove("locked");intro.style.display="none"},2500)}
 intro.addEventListener("click",light);
+setTimeout(light,800);
 if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.body.classList.remove("locked");
 </script>
 </body>
